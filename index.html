@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WTFGEDelphia | 开源项目</title>
+<meta name="description" content="WTFGEDelphia 的 GitHub Pages：开源项目展示。">
+<link rel="icon" href="https://avatars.githubusercontent.com/WTFGEDelphia">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .card { transition: transform .2s ease, border-color .2s ease; }
+  .card:hover { transform: translateY(-3px); border-color: #eab308; }
+</style>
+</head>
+<body class="bg-slate-950 text-slate-200">
+
+<!-- Nav -->
+<header class="fixed top-0 inset-x-0 z-50 bg-slate-950/85 backdrop-blur border-b border-slate-800">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3 font-bold text-lg">
+      <img src="https://avatars.githubusercontent.com/WTFGEDelphia" alt="WTFGEDelphia" class="w-9 h-9 rounded-full border border-slate-700">
+      <span>WTFGE<span class="text-yellow-500">Delphia</span></span>
+    </a>
+    <div class="hidden md:flex items-center gap-8 text-sm">
+      <a href="#projects" class="hover:text-yellow-400">项目</a>
+      <a href="#about" class="hover:text-yellow-400">关于</a>
+      <a href="https://github.com/WTFGEDelphia" target="_blank" rel="noopener" class="hover:text-yellow-400"><i class="fab fa-github text-xl"></i></a>
+    </div>
+    <button id="mobile-menu-button" class="md:hidden text-xl" aria-label="菜单"><i class="fas fa-bars"></i></button>
+  </nav>
+  <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 px-4 py-3 space-y-3 text-sm">
+    <a href="#projects" class="block">项目</a>
+    <a href="#about" class="block">关于</a>
+    <a href="https://github.com/WTFGEDelphia" target="_blank" rel="noopener" class="block">GitHub</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="home" class="pt-32 pb-16 px-4">
+  <div class="max-w-6xl mx-auto text-center">
+    <img src="https://avatars.githubusercontent.com/WTFGEDelphia" alt="WTFGEDelphia" class="w-28 h-28 rounded-full mx-auto border-2 border-yellow-500/60">
+    <h1 class="mt-6 text-4xl md:text-5xl font-extrabold">WTFGE<span class="text-yellow-500">Delphia</span></h1>
+    <p class="mt-4 text-slate-400 max-w-2xl mx-auto">开源项目与工具集合，涵盖 iOS 侧载生态、AI 工具与自动化脚本。</p>
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+      <a href="#projects" class="px-6 py-3 rounded-lg bg-yellow-500 text-slate-950 font-semibold hover:bg-yellow-400"><i class="fas fa-code mr-2"></i>查看项目</a>
+      <a href="https://github.com/WTFGEDelphia" target="_blank" rel="noopener" class="px-6 py-3 rounded-lg border border-slate-700 hover:border-yellow-500"><i class="fab fa-github mr-2"></i>GitHub</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- Projects -->
+<section id="projects" class="py-16 px-4 bg-slate-900/50">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-center">开源<span class="text-yellow-500">项目</span></h2>
+    <div class="mt-10 grid gap-6 md:grid-cols-2">
+      <article class="card rounded-xl border border-slate-800 bg-slate-900 p-6">
+        <div class="flex items-start justify-between gap-4">
+          <h3 class="text-xl font-bold"><i class="fas fa-store text-yellow-500 mr-2"></i>AltGallery</h3>
+          <img alt="GitHub stars" src="https://img.shields.io/github/stars/WTFGEDelphia/AltGallery?style=flat-square&logo=github&label=stars&color=eab308&labelColor=1e293b">
+        </div>
+        <p class="mt-3 text-slate-400 text-sm leading-relaxed">精选 AltStore 软件源：汇聚 GitHub 上的开源 iOS 应用，自动更新。把源地址添加到 AltStore / SideStore 即可订阅。</p>
+        <div class="mt-5 flex flex-wrap gap-3 text-sm">
+          <a href="https://github.com/WTFGEDelphia/AltGallery" target="_blank" rel="noopener" class="text-yellow-400 hover:underline"><i class="fab fa-github mr-1"></i>仓库</a>
+          <a href="https://alt.delphia.de5.net" target="_blank" rel="noopener" class="text-yellow-400 hover:underline"><i class="fas fa-globe mr-1"></i>软件源</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-16 px-4">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="text-3xl font-bold">关于</h2>
+    <p class="mt-4 text-slate-400 leading-relaxed">这里是 WTFGEDelphia 的 GitHub Pages 主页，汇总维护中的开源项目。问题与建议欢迎到对应仓库提 Issue 或 PR。</p>
+    <a href="https://github.com/WTFGEDelphia" target="_blank" rel="noopener" class="inline-block mt-6 px-6 py-3 rounded-lg border border-slate-700 hover:border-yellow-500 text-sm"><i class="fab fa-github mr-2"></i>GitHub 主页</a>
+  </div>
+</section>
+
+<footer class="py-8 px-4 border-t border-slate-800 text-center text-sm text-slate-500">
+  <p>© <span id="year"></span> WTFGEDelphia · Powered by GitHub Pages</p>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const menuBtn = document.getElementById('mobile-menu-button');
+  const menu = document.getElementById('mobile-menu');
+  menuBtn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+
+</script>
+</body>
+</html>
